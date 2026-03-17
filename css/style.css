@@ -1,0 +1,272 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    }
+    
+    body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    }
+    
+    /* Layout */
+    .split{
+    display:flex;
+    height:100vh;
+    }
+    
+    /* Left Section */
+    .left{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:80px;
+    color:white;
+    }
+    
+    .left h1{
+    font-size:42px;
+    margin-bottom:15px;
+    }
+    
+    .left p{
+    font-size:18px;
+    margin-bottom:20px;
+    opacity:0.9;
+    }
+    
+    .left ul{
+    list-style:none;
+    }
+    
+    .left li{
+    margin:10px 0;
+    font-size:16px;
+    }
+    
+    /* Right Section */
+    .right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    }
+    
+    /* Card */
+    .card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    width:350px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+    }
+    
+    /* Inputs */
+    .card input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+    }
+    
+    /* Button */
+    .card button{
+    width:100%;
+    padding:12px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    }
+    
+    /* Links */
+    .card a{
+    color:#667eea;
+    text-decoration:none;
+    }
+    
+    /* Responsive */
+    @media(max-width:768px){
+    .split{
+    flex-direction:column;
+    }
+    
+    .left{
+    padding:40px;
+    text-align:center;
+    }
+    }
+    /* DASHBOARD FIX */
+.dashboard{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    }
+    
+    /* Container */
+    .dashboard .container{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+    
+    /* Header */
+    .dashboard .header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    }
+    
+    /* Logout */
+    .logout{
+    background:#ff4d4d;
+    color:white;
+    padding:8px 12px;
+    border-radius:6px;
+    text-decoration:none;
+    }
+    
+    /* Cards */
+    .dashboard .cards{
+    display:flex;
+    gap:15px;
+    margin:20px 0;
+    }
+    
+    .dashboard .card-box{
+    flex:1;
+    padding:15px;
+    color:white;
+    border-radius:8px;
+    text-align:center;
+    }
+    
+    .dashboard .card-box:nth-child(1){background:#4CAF50;}
+    .dashboard .card-box:nth-child(2){background:#2196F3;}
+    .dashboard .card-box:nth-child(3){background:#f44336;}
+    
+    /* Form */
+    .dashboard .row{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+    }
+    
+    .dashboard .row input{
+    flex:1;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    }
+    
+    .dashboard .row button{
+    background:#28a745;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    }
+    
+    /* Table */
+    .dashboard table{
+    width:100%;
+    border-collapse:collapse;
+    }
+    
+    .dashboard th{
+    background:#333;
+    color:white;
+    padding:10px;
+    }
+    
+    .dashboard td{
+    padding:10px;
+    text-align:center;
+    }
+    
+    .dashboard tr:nth-child(even){
+    background:#f2f2f2;
+    }
+    
+    /* Buttons */
+    .dashboard .toggle{
+    background:#007bff;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+    }
+    
+    .dashboard .delete{
+    background:#ff4d4d;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+    }
+    
+    /* Progress */
+    .dashboard .progress{
+    margin-top:20px;
+    height:20px;
+    background:#ddd;
+    border-radius:10px;
+    }
+    
+    .dashboard .progress div{
+    height:100%;
+    background:#28a745;
+    border-radius:10px;
+    }
+    /* Habit Input */
+.input-habit{
+    flex:2;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:15px;
+    }
+    
+    /* Time Input */
+    .input-time{
+    flex:1;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:15px;
+    background:white;
+    cursor:pointer;
+    }
+    
+    /* Fix weird icon spacing */
+    .input-time::-webkit-calendar-picker-indicator{
+    cursor:pointer;
+    filter: invert(0.5);
+    }
+    
+    /* Better row alignment */
+    .dashboard .row{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    }
+    .time-picker{
+        display:flex;
+        gap:8px;
+        }
+        
+        .time-picker select{
+        padding:10px;
+        border-radius:8px;
+        border:1px solid #ccc;
+        font-size:14px;
+        }
+        
